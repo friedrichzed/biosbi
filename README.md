@@ -2,6 +2,9 @@
 
 Interactive teaching and experimentation app for cryo-EM and simulation-based inference. A GNN final project.
 
+<img width="825" height="838" alt="grafik" src="https://github.com/user-attachments/assets/4e6e6898-e8ae-4187-a954-9146e5fefa33" />
+
+
 ## Motivation
 
 This project combines interactive visual explanations with runnable simulations so ideas from diffraction, Fourier space, and SBI become easier to explore. The goal is to move from static notes to a hands-on learning workflow where you can tweak parameters and immediately see what changes.
